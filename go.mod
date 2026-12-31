@@ -1,5 +1,5 @@
 module github.com/JoshuaDoes/gofuckyourself
 
-go 1.23.4
+go 1.25.0
 
-require golang.org/x/text v0.25.0
+require golang.org/x/text v0.39.0
